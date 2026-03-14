@@ -1,0 +1,180 @@
+{
+  "brand_identity": {
+    "name": "SOMRAS BAR & KITCHEN",
+    "tone": "Warm, Low-light, Weekend-Evening Energy, Modern Speakeasy",
+    "target_audience": "Young urban professionals (22-40) in Bengaluru",
+    "vibe": "Energetic but Classy, Rooftop Breeze, Glowing Shelves"
+  },
+  "design_system": {
+    "colors": {
+      "palette": {
+        "background": {
+          "primary": "#0A0A0A",
+          "secondary": "#141414",
+          "tertiary": "#1F1B18"
+        },
+        "text": {
+          "primary": "#F5F5F0",
+          "secondary": "#A3A3A3",
+          "accent": "#D4AF37"
+        },
+        "accent": {
+          "gold": "#D4AF37",
+          "neon_amber": "#FFBF00",
+          "neon_purple": "#9D00FF",
+          "glass_border": "rgba(212, 175, 55, 0.15)"
+        },
+        "status": {
+          "success": "#10B981",
+          "error": "#EF4444"
+        }
+      },
+      "gradients": {
+        "gold_glow": "radial-gradient(circle at center, rgba(212, 175, 55, 0.15) 0%, rgba(10, 10, 10, 0) 70%)",
+        "neon_pulse": "linear-gradient(45deg, #FFBF00, #D4AF37)"
+      }
+    },
+    "typography": {
+      "font_family": {
+        "headings": "Playfair Display, serif",
+        "body": "Manrope, sans-serif",
+        "accent": "Barlow Condensed, sans-serif"
+      },
+      "weights": {
+        "headings": "700",
+        "body": "400",
+        "accent": "600"
+      },
+      "sizes": {
+        "h1": "text-5xl md:text-7xl",
+        "h2": "text-4xl md:text-5xl",
+        "h3": "text-2xl md:text-3xl",
+        "body": "text-base md:text-lg",
+        "caption": "text-sm tracking-widest uppercase"
+      }
+    },
+    "spacing": {
+      "container_padding": "px-6 md:px-12 lg:px-24",
+      "section_gap": "py-20 md:py-32",
+      "element_gap": "gap-6 md:gap-12"
+    },
+    "visual_enhancers": {
+      "glassmorphism": "bg-neutral-900/60 backdrop-blur-md border border-white/10",
+      "neon_glow": "shadow-[0_0_20px_rgba(255,191,0,0.3)]",
+      "gold_border": "border border-[#D4AF37]/30",
+      "rounded": "rounded-none md:rounded-lg"
+    }
+  },
+  "layout_strategy": {
+    "type": "Single Page Scrolling",
+    "structure": [
+      {
+        "section": "Navigation",
+        "type": "Sticky Glass Header",
+        "content": ["Logo (Left)", "Links (Hidden Mobile, Visible Desktop)", "CTA (Right)"]
+      },
+      {
+        "section": "Hero",
+        "type": "Full Screen Immersive",
+        "elements": [
+          "Background: Dark atmospheric image/video",
+          "Headline: 'Nights in HSR, shaken to perfection.' (Center/Left aligned)",
+          "Subcopy: Late-night hours + craft drinks context",
+          "CTAs: 'Reserve a Table' (Primary, Gold), 'Get Directions' (Secondary, Outline)"
+        ]
+      },
+      {
+        "section": "What to Expect",
+        "type": "Bento Grid (Asymmetrical)",
+        "elements": [
+          "Card 1 (Large): Ambience image with 'Rooftop Breeze' text overlay",
+          "Card 2 (Tall): Vertical text regarding 'Attentive Service'",
+          "Card 3 (Square): Detail shot of 'Glowing Bar Shelves'"
+        ]
+      },
+      {
+        "section": "Menu Highlights",
+        "type": "Horizontal Scroll / Carousel or List",
+        "elements": [
+          "Headline: 'Curated for the Night'",
+          "Items: Tequila Sunset, Basha Fish, Jalapeño Cheese Poppers, Chicken Wings, Hakka Noodles",
+          "Style: Minimalist list with ingredients, NO prices"
+        ]
+      },
+      {
+        "section": "Gallery",
+        "type": "Masonry or Staggered Grid",
+        "elements": ["3 high-quality atmospheric shots with captions"]
+      },
+      {
+        "section": "Testimonials",
+        "type": "Marquee or Cards",
+        "elements": ["4 reviews styled as dark glass cards with gold stars"]
+      },
+      {
+        "section": "Plan Your Night",
+        "type": "Split Layout (Info + Map)",
+        "elements": [
+          "Left: Hours (12pm-1am), Parking Warning, Phone, Address",
+          "Right: Embedded Google Map (Grayscale/Dark styling)"
+        ]
+      },
+      {
+        "section": "Footer",
+        "type": "Minimal",
+        "elements": ["Social Links", "Copyright", "Quick Links"]
+      }
+    ]
+  },
+  "components": {
+    "Button": {
+      "variants": {
+        "primary": "bg-[#D4AF37] text-black hover:bg-[#FFBF00] transition-all duration-300 font-bold uppercase tracking-wider",
+        "secondary": "border border-[#D4AF37] text-[#D4AF37] hover:bg-[#D4AF37]/10 transition-all duration-300 font-bold uppercase tracking-wider"
+      }
+    },
+    "Card": {
+      "base": "bg-neutral-900/50 backdrop-blur-sm border border-white/5 hover:border-[#D4AF37]/50 transition-colors duration-300"
+    }
+  },
+  "assets": {
+    "images": {
+      "hero_bg": "https://images.unsplash.com/photo-1758165532022-a68f291317ba?q=80&w=2000&auto=format&fit=crop",
+      "ambience_1": "https://images.unsplash.com/photo-1770597105012-eb0007c137d8?q=80&w=800&auto=format&fit=crop",
+      "ambience_2": "https://images.unsplash.com/photo-1768949005507-8c0f571285f4?q=80&w=800&auto=format&fit=crop",
+      "menu_bg": "https://images.unsplash.com/photo-1680818033188-24092026503a?q=80&w=1200&auto=format&fit=crop",
+      "food_1": "https://images.unsplash.com/photo-1626970188409-f71e532a6eaf?q=80&w=600&auto=format&fit=crop",
+      "social_1": "https://images.unsplash.com/photo-1670525990631-0ceee7098a08?q=80&w=400&auto=format&fit=crop",
+      "social_2": "https://images.unsplash.com/photo-1745052818297-da4cd34a77c2?q=80&w=400&auto=format&fit=crop"
+    },
+    "icons_library": "lucide-react"
+  },
+  "motion_guidelines": {
+    "libraries": ["framer-motion", "lenis"],
+    "preferences": {
+      "scroll": "Smooth, momentum-based (Lenis)",
+      "entrance": "Staggered fade-up (y: 20 -> 0, opacity: 0 -> 1)",
+      "hover": "Scale 1.05 or Text glow",
+      "reduced_motion": "Respect user preference"
+    }
+  },
+  "instructions_to_main_agent": [
+    "1. SETUP: Install 'framer-motion', '@studio-freight/react-lenis' (or just 'lenis' or '@lenis/react'), 'lucide-react', 'clsx', 'tailwind-merge'.",
+    "2. THEME: Update 'src/index.css' to include the custom color variables for dark mode default. Force dark mode class on the HTML tag or body.",
+    "3. FONTS: Import 'Playfair Display' and 'Manrope' from Google Fonts in 'src/index.css'.",
+    "4. COMPONENTS: Use Shadcn UI for the 'Carousel' (Testimonials) and basic structure, but heavily customize styles to match the 'Gold & Charcoal' theme. Do not use default white cards.",
+    "5. MAP: Use a standard iframe for Google Maps but apply a CSS grayscale filter (filter: grayscale(100%) invert(90%)) to match the dark theme.",
+    "6. MOBILE: Ensure the 'Reserve' button is always accessible (sticky bottom or top).",
+    "7. MENU: Do not display prices. Focus on the description and ingredients.",
+    "8. ACCESSIBILITY: Ensure Gold text on Charcoal background meets contrast ratios (at least 4.5:1 for small text, 3:1 for large). Use lighter gold (#E5C565) for text if needed."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Do not get biased or lean towards generic AI examples.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters (12-24px blur).",
+    "Every interaction needs micro-animations.",
+    "Use 2-3x more spacing than feels comfortable.",
+    "Subtle grain textures, noise overlays, custom cursors.",
+    "Missing categories (especially sponsor logos) = main agent will use placeholder text which is FORBIDDEN."
+  ]
+}
