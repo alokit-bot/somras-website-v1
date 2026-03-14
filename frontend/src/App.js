@@ -125,7 +125,8 @@ const Navbar = () => {
       {/* Mobile overlay menu */}
       <div
         data-testid="mobile-menu"
-        className={`fixed inset-0 z-40 bg-black/96 backdrop-blur-xl flex flex-col items-center justify-center gap-7 transition-all duration-500 ${
+        aria-hidden={!menuOpen}
+      className={`fixed inset-0 z-40 bg-black/96 backdrop-blur-xl flex flex-col items-center justify-center gap-7 transition-all duration-500 ${
           menuOpen ? 'opacity-100 pointer-events-auto' : 'opacity-0 pointer-events-none'
         }`}
       >
@@ -202,7 +203,7 @@ const Hero = () => (
 
       <div className="mt-10 flex items-center justify-center gap-2.5 text-white/35 text-sm font-manrope fade-in-up" style={{ animationDelay: '1s' }}>
         <div className="flex gap-0.5">
-          {[...Array(5)].map((_, i) => <Star key={i} size={12} className="fill-gold text-gold" />)}
+          {[...Array(5)].map((_, i) => <Star key={i} size={12} fill="#D4AF37" color="#D4AF37" />)}
         </div>
         <span>4.8 &nbsp;·&nbsp; 5,097 Google reviews</span>
       </div>
@@ -394,7 +395,7 @@ const Testimonials = () => (
         <div className="mt-5 w-16 h-0.5 bg-gold mx-auto" />
         <div className="mt-5 flex items-center justify-center gap-2">
           <div className="flex gap-0.5">
-            {[...Array(5)].map((_, i) => <Star key={i} size={13} className="fill-gold text-gold" />)}
+            {[...Array(5)].map((_, i) => <Star key={i} size={13} fill="#D4AF37" color="#D4AF37" />)}
           </div>
           <span className="font-manrope text-white/40 text-sm">4.8 average &nbsp;·&nbsp; 5,097 reviews on Google</span>
         </div>
@@ -408,7 +409,7 @@ const Testimonials = () => (
               className="group p-8 border border-white/[0.06] hover:border-gold/20 bg-white/[0.015] hover:bg-white/[0.03] transition-all duration-300 flex flex-col gap-5 h-full"
             >
               <div className="flex gap-1">
-                {[...Array(stars)].map((_, j) => <Star key={j} size={13} className="fill-gold text-gold" />)}
+                {[...Array(stars)].map((_, j) => <Star key={j} size={13} fill="#D4AF37" color="#D4AF37" />)}
               </div>
               <blockquote className="font-manrope text-white/75 text-base leading-relaxed italic flex-1">
                 "{review}"
