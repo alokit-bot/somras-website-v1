@@ -82,7 +82,7 @@ const Navbar = () => {
               className="h-10 w-10 object-cover rounded-full ring-1 ring-gold/30 group-hover:ring-gold/70 transition-all duration-300"
             />
             <div className="hidden sm:block">
-              <p className="font-playfair text-gold font-bold text-base leading-none tracking-wider">SOMRAS</p>
+              <p className="font-playfair font-bold text-base leading-none tracking-wider" style={{ color: '#D4AF37' }}>SOMRAS</p>
               <p className="text-white/35 text-[10px] tracking-[0.22em] uppercase font-manrope mt-0.5">Bar & Kitchen</p>
             </div>
           </button>
@@ -105,7 +105,10 @@ const Navbar = () => {
             <a
               href="tel:+919663846153"
               data-testid="navbar-reserve-btn"
-              className="hidden md:flex items-center gap-2 bg-gold hover:bg-gold-bright text-black text-xs font-bold uppercase tracking-wider px-5 py-2.5 transition-all duration-200 hover:shadow-gold-glow"
+              className="hidden md:flex items-center gap-2 text-black text-xs font-bold uppercase tracking-wider px-5 py-2.5 transition-all duration-200 hover:shadow-gold-glow"
+              style={{ backgroundColor: '#D4AF37' }}
+              onMouseEnter={e => e.currentTarget.style.backgroundColor = '#FFBF00'}
+              onMouseLeave={e => e.currentTarget.style.backgroundColor = '#D4AF37'}
             >
               <Phone size={13} />
               Reserve
@@ -184,7 +187,10 @@ const Hero = () => (
         <a
           href="tel:+919663846153"
           data-testid="hero-reserve-btn"
-          className="group flex items-center gap-2.5 bg-gold hover:bg-gold-bright text-black font-bold uppercase tracking-wider px-8 py-4 text-sm transition-all duration-300 hover:shadow-gold-glow hover:scale-[1.02] w-full sm:w-auto justify-center"
+          className="group flex items-center gap-2.5 text-black font-bold uppercase tracking-wider px-8 py-4 text-sm transition-all duration-300 hover:shadow-gold-glow hover:scale-[1.02] w-full sm:w-auto justify-center"
+          style={{ backgroundColor: '#D4AF37' }}
+          onMouseEnter={e => e.currentTarget.style.backgroundColor = '#FFBF00'}
+          onMouseLeave={e => e.currentTarget.style.backgroundColor = '#D4AF37'}
         >
           <Phone size={15} />
           Reserve a Table
@@ -242,7 +248,7 @@ const WhatToExpect = () => (
               className="group p-7 border border-white/[0.06] hover:border-gold/25 bg-white/[0.015] hover:bg-white/[0.03] transition-all duration-300 h-full flex flex-col"
             >
               <div className="w-11 h-11 rounded-full border border-gold/25 flex items-center justify-center mb-5 group-hover:border-gold/60 group-hover:shadow-gold-glow transition-all duration-300 shrink-0">
-                <Icon className="text-gold" size={18} />
+                <Icon color="#D4AF37" size={18} />
               </div>
               <h3 className="font-playfair text-white text-lg font-semibold mb-3">{title}</h3>
               <p className="font-manrope text-white/45 text-sm leading-relaxed">{desc}</p>
@@ -447,7 +453,7 @@ const PlanYourNight = () => (
           <div className="space-y-8">
             <div className="flex gap-5">
               <div className="w-12 h-12 shrink-0 rounded-full border border-gold/25 flex items-center justify-center">
-                <Clock className="text-gold" size={18} />
+                <Clock color="#D4AF37" size={18} />
               </div>
               <div>
                 <p className="font-playfair text-white text-lg font-semibold mb-1">Hours</p>
@@ -458,7 +464,7 @@ const PlanYourNight = () => (
 
             <div className="flex gap-5">
               <div className="w-12 h-12 shrink-0 rounded-full border border-gold/25 flex items-center justify-center">
-                <Phone className="text-gold" size={18} />
+                <Phone color="#D4AF37" size={18} />
               </div>
               <div>
                 <p className="font-playfair text-white text-lg font-semibold mb-1">Reservations</p>
@@ -475,7 +481,7 @@ const PlanYourNight = () => (
 
             <div className="flex gap-5">
               <div className="w-12 h-12 shrink-0 rounded-full border border-gold/25 flex items-center justify-center">
-                <MapPin className="text-gold" size={18} />
+                <MapPin color="#D4AF37" size={18} />
               </div>
               <div>
                 <p className="font-playfair text-white text-lg font-semibold mb-1">Address</p>
@@ -497,7 +503,7 @@ const PlanYourNight = () => (
 
             {/* Parking warning */}
             <div className="flex gap-4 p-5 border border-gold-bright/15 bg-gold-bright/[0.03]">
-              <AlertCircle className="text-gold-bright shrink-0 mt-0.5" size={17} />
+              <AlertCircle color="#FFBF00" className="shrink-0 mt-0.5" size={17} />
               <div>
                 <p className="font-manrope text-white/75 text-sm font-semibold mb-1">Heads-up on Parking</p>
                 <p className="font-manrope text-white/40 text-xs leading-relaxed">
