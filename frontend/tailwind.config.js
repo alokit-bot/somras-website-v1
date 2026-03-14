@@ -7,6 +7,26 @@ module.exports = {
   ],
   theme: {
   	extend: {
+  		fontFamily: {
+  			playfair: ['"Playfair Display"', 'serif'],
+  			manrope: ['Manrope', 'sans-serif'],
+  		},
+  		colors: {
+  			gold: {
+  				DEFAULT: '#D4AF37',
+  				bright: '#FFBF00',
+  				dark: '#B8960C',
+  			},
+  			charcoal: {
+  				DEFAULT: '#0A0A0A',
+  				50: '#141414',
+  				100: '#1F1B18',
+  			},
+  		},
+  		boxShadow: {
+  			'gold-glow': '0 0 22px rgba(212, 175, 55, 0.45)',
+  			'gold-glow-lg': '0 0 45px rgba(212, 175, 55, 0.25)',
+  		},
   		borderRadius: {
   			lg: 'var(--radius)',
   			md: 'calc(var(--radius) - 2px)',

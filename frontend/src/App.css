@@ -1,34 +1,78 @@
-.App-logo {
-    height: 40vmin;
-    pointer-events: none;
+/* ─── Fonts ──────────────────────────────────────── */
+/* Imported in index.css */
+
+/* ─── Smooth scroll ──────────────────────────────── */
+html { scroll-behavior: smooth; }
+
+/* ─── Remove default App styles ─────────────────── */
+.App-header, .App-link, .App-logo { display: none; }
+
+/* ─── Hero entrance animations ───────────────────── */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(28px); }
+  to   { opacity: 1; transform: translateY(0); }
 }
 
-@media (prefers-reduced-motion: no-preference) {
-    .App-logo {
-        animation: App-logo-spin infinite 20s linear;
-    }
+.fade-in-up {
+  opacity: 0;
+  animation: fadeInUp 0.9s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 
-.App-header {
-    background-color: #0f0f10;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    font-size: calc(10px + 2vmin);
-    color: white;
+/* ─── Gold shimmer on headings ───────────────────── */
+@keyframes goldShimmer {
+  0%   { background-position: -200% center; }
+  100% { background-position: 200% center; }
 }
 
-.App-link {
-    color: #61dafb;
+.gold-shimmer {
+  background: linear-gradient(
+    90deg,
+    #B8960C 0%,
+    #D4AF37 18%,
+    #FFBF00 38%,
+    #F5D76E 50%,
+    #FFBF00 62%,
+    #D4AF37 82%,
+    #B8960C 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  animation: goldShimmer 4.5s linear infinite;
+  display: inline;
 }
 
-@keyframes App-logo-spin {
-    from {
-        transform: rotate(0deg);
-    }
-    to {
-        transform: rotate(360deg);
-    }
+/* ─── Grain / noise overlay ──────────────────────── */
+.noise-layer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0.025;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+}
+
+/* ─── Scrollbar ──────────────────────────────────── */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: #0A0A0A; }
+::-webkit-scrollbar-thumb { background: #D4AF37; border-radius: 2px; }
+::-webkit-scrollbar-thumb:hover { background: #FFBF00; }
+
+/* ─── Selection ──────────────────────────────────── */
+::selection {
+  background: rgba(212, 175, 55, 0.25);
+  color: #fff;
+}
+
+/* ─── Fix for mobile nav overflow ───────────────── */
+body { overflow-x: hidden; }
+
+/* ─── Map iframe fix ─────────────────────────────── */
+iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
 }
