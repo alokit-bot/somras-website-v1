@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/somras-website-v1/static/css/main.c07ede1b.css",
+    "main.js": "/somras-website-v1/static/js/main.ea362d47.js",
+    "index.html": "/somras-website-v1/index.html",
+    "main.c07ede1b.css.map": "/somras-website-v1/static/css/main.c07ede1b.css.map",
+    "main.ea362d47.js.map": "/somras-website-v1/static/js/main.ea362d47.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c07ede1b.css",
+    "static/js/main.ea362d47.js"
+  ]
+}
